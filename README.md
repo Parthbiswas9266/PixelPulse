@@ -13,7 +13,7 @@ A full-stack IoT LED matrix device built around an **ESP32-C3 SuperMini**, house
 
 - **MCU:** ESP32-C3 SuperMini v3 (4 MB Flash)
 - **Display:** 8×8 WS2812B Addressable RGB LED Matrix behind a **1.25 mm blue PLA dead-front diffuser** (hides the black PCB when off; glows cleanly when lit)
-- **Enclosure:** 80 × 80 × 40 mm boxy blue PLA housing with an internal perfboard carrier and JST connectors for serviceable assembly
+- **Enclosure:** 80 × 80 × 40 mm boxy blue PLA housing with serviceable plug-in connectors
 - **Power:** External 5.2 V – 5.3 V USB-A / 5 V barrel supply on the left wall (common GND rail); USB-C reserved strictly for initial wired flashing and serial debugging
 
 ### Pinout
@@ -25,6 +25,27 @@ A full-stack IoT LED matrix device built around an **ESP32-C3 SuperMini**, house
 | **3 V Blue Panel LED (`+`)** | `GPIO 5` | 100–220 Ω series resistor (top metallic bezel mount) |
 | **Momentary Push Button (NO)** | `GPIO 2` | `INPUT_PULLUP`; switched to GND (top metallic mount) |
 | **Reserved / Spare** | `GPIO 8`, `GPIO 9` | Onboard LED (`GPIO 8`) & BOOT (`GPIO 9`) kept free |
+
+---
+
+## Custom Carrier PCB
+
+A custom two-layer carrier board replaces the initial hand-wired perfboard for clean, repeatable assembly. It features plug-in female headers for the **ESP32-C3 SuperMini**, an onboard **USB-A power input**, dedicated connectors for the **LED Matrix**, **Push Button**, and **3.3 V LED**, onboard series resistors, and 4 mounting holes.
+
+<p align="center">
+  <img src="./Images/PixelPulse_IMG-7.png" alt="PixelPulse Custom Carrier PCB 3D Render" width="75%" />
+</p>
+
+### PCB Design & Manufacturing Files
+
+All fabrication and schematic files are included in the [`PCB/`](./PCB) directory:
+
+| File | Description |
+| :--- | :--- |
+| [`SCH_Schematic.pdf`](./PCB/SCH_Schematic.pdf) | Full carrier board schematic |
+| [`Gerber_v1.zip`](./PCB/Gerber_v1.zip) | Production Gerber files (ready for fab) |
+| [`BOM_v1.csv`](./PCB/BOM_v1.csv) | Bill of Materials |
+| [`PickAndPlace_v1.csv`](./PCB/PickAndPlace_v1.csv) | Centroid / Pick-and-Place assembly data |
 
 ---
 
@@ -64,8 +85,9 @@ Because the electronics are sealed inside the enclosure, firmware updates are de
 
 ```text
 PixelPulse/
-├── Images/        # Hardware & enclosure photos
-├── docs/          # PixelPulse_Hardware_OTA_Reference_v3.1.pdf
+├── Images/        # Hardware, enclosure & PCB 3D preview images
+├── PCB/           # Custom carrier board schematic, Gerbers, BOM & CPL files
+├── docs/          # PixelPulse_Hardware_OTA_Reference_v3.1.pdf (planned)
 ├── firmware/      # ESP32-C3 Arduino sketches & OTA manager (planned)
 ├── supabase/      # SQL migrations & device-sync Edge Function (planned)
 └── web/           # React + Vite + Tailwind frontend (planned)
