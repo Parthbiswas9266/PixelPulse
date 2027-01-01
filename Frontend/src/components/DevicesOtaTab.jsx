@@ -89,7 +89,7 @@ export function DevicesOtaTab({
         {telemetryCards.map(({ label, value, sub, icon: Icon, accent }) => (
           <div
             key={label}
-            className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-4 shadow-sm"
+            className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-[#fbfaf7] dark:bg-[#111827] p-4 shadow-sm"
           >
             <div className="flex items-center justify-between gap-2 mb-3">
               <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
@@ -129,7 +129,7 @@ export function DevicesOtaTab({
       </div>
 
       {/* Cloud Pull OTA Card */}
-      <section className="max-w-xl rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-5 sm:p-6 shadow-sm">
+      <section className="max-w-xl rounded-2xl border border-slate-200 dark:border-slate-800 bg-[#fbfaf7] dark:bg-[#111827] p-5 sm:p-6 shadow-sm">
         <div className="flex items-center gap-2.5 mb-1.5">
           <CloudDownload className="w-5 h-5 text-sky-500 dark:text-sky-400" />
           <h3 className="text-base font-semibold text-slate-900 dark:text-white">

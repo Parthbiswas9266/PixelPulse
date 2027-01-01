@@ -17,7 +17,7 @@ export function Toast({ toast }) {
       ? 'border-amber-300 bg-amber-50 text-amber-800 dark:border-amber-500/40 dark:bg-[#1e1b16] dark:text-amber-300'
       : variant === 'success'
         ? 'border-emerald-300 bg-emerald-50 text-emerald-800 dark:border-emerald-500/40 dark:bg-[#0f1f1c] dark:text-emerald-300'
-        : 'border-sky-200 bg-white text-slate-900 dark:border-sky-500/40 dark:bg-[#111827] dark:text-white';
+        : 'border-sky-200 bg-[#fbfaf7] text-slate-900 dark:border-sky-500/40 dark:bg-[#111827] dark:text-white';
 
   return (
     <div

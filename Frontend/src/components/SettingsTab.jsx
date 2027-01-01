@@ -16,18 +16,18 @@ export function SettingsTab({
   const rememberMeActive = getRememberMe();
 
   return (
-    <div className="max-w-2xl space-y-5">
-      <h2 className="text-xl font-bold tracking-tight text-slate-900 dark:text-white">
+    <div className="max-w-2xl mx-auto space-y-5">
+      <h2 className="text-center text-xl font-bold tracking-tight text-slate-900 dark:text-white">
         Device & App Settings
       </h2>
 
       {/* CLOCK & DISPLAY */}
-      <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-5 sm:p-6 shadow-sm space-y-6">
-        <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+      <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-[#fbfaf7] dark:bg-[#111827] p-5 sm:p-6 shadow-sm space-y-6">
+        <div className="text-center text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
           Clock & Display
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex flex-col items-center text-center gap-3">
           <div>
             <div className="text-sm font-semibold text-slate-900 dark:text-white">
               Timezone
@@ -41,7 +41,7 @@ export function SettingsTab({
           </span>
         </div>
 
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div className="flex flex-col items-center text-center gap-3">
           <div>
             <div className="text-sm font-semibold text-slate-900 dark:text-white">
               Time Format
@@ -114,13 +114,13 @@ export function SettingsTab({
       </section>
 
       {/* SOUND & BUZZER (GPIO 4) */}
-      <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-5 sm:p-6 shadow-sm space-y-5">
-        <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+      <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-[#fbfaf7] dark:bg-[#111827] p-5 sm:p-6 shadow-sm space-y-5">
+        <div className="text-center text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
           Sound & Buzzer (GPIO 4)
         </div>
 
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div className="flex items-start gap-3">
+        <div className="flex flex-col items-center text-center gap-4">
+          <div className="flex flex-col items-center text-center gap-3">
             <div
               className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${
                 device.soundEnabled
@@ -163,7 +163,7 @@ export function SettingsTab({
           </button>
         </div>
 
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
+        <div className="flex flex-col items-center text-center gap-3 pt-1">
           <label
             htmlFor="chime-style-select"
             className="text-sm font-medium text-slate-700 dark:text-slate-200"
@@ -193,8 +193,8 @@ export function SettingsTab({
       </section>
 
       {/* FACTORY RESET THE DEVICE */}
-      <section className="rounded-2xl border border-rose-200 dark:border-rose-500/30 bg-white dark:bg-[#111827] p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div className="flex items-start gap-3">
+      <section className="rounded-2xl border border-rose-200 dark:border-rose-500/30 bg-[#fbfaf7] dark:bg-[#111827] p-5 sm:p-6 shadow-sm flex flex-col items-center text-center gap-4">
+        <div className="flex flex-col items-center text-center gap-3">
           <div className="w-10 h-10 rounded-xl bg-rose-100 dark:bg-rose-500/15 text-[#e11d48] dark:text-[#f43f5e] flex items-center justify-center shrink-0">
             <AlertTriangle className="w-5 h-5" />
           </div>
@@ -217,8 +217,8 @@ export function SettingsTab({
       </section>
 
       {/* ACCOUNT & SESSION */}
-      <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div className="flex items-start gap-3 min-w-0">
+      <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-[#fbfaf7] dark:bg-[#111827] p-5 sm:p-6 shadow-sm flex flex-col items-center text-center gap-4">
+        <div className="flex flex-col items-center text-center gap-3 min-w-0">
           <div className="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 text-emerald-500 flex items-center justify-center shrink-0">
             <ShieldCheck className="w-5 h-5" />
           </div>

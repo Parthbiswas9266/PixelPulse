@@ -202,7 +202,7 @@ export function PixelStudioTab({
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
       {/* Left Card — 8x8 Interactive Canvas */}
-      <section className="lg:col-span-7 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-5 sm:p-6 shadow-sm">
+      <section className="lg:col-span-7 rounded-2xl border border-slate-200 dark:border-slate-800 bg-[#fbfaf7] dark:bg-[#111827] p-5 sm:p-6 shadow-sm">
         <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
           <div>
             <h2 className="text-base sm:text-lg font-semibold text-slate-900 dark:text-white leading-tight">
@@ -419,7 +419,7 @@ export function PixelStudioTab({
       {/* Right Column */}
       <div className="lg:col-span-5 space-y-5">
         {/* Right Top — Hardware Preview & Push */}
-        <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-5 sm:p-6 shadow-sm">
+        <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-[#fbfaf7] dark:bg-[#111827] p-5 sm:p-6 shadow-sm">
           <div className="flex items-center justify-between gap-2 mb-4">
             <h2 className="text-base font-semibold text-slate-900 dark:text-white">
               Hardware Preview
@@ -470,7 +470,7 @@ export function PixelStudioTab({
         </section>
 
         {/* Right Bottom — AI Animation Generator */}
-        <section className="rounded-2xl border border-sky-200/80 dark:border-sky-500/25 bg-white dark:bg-[#111827] p-5 sm:p-6 shadow-sm">
+        <section className="rounded-2xl border border-sky-200/80 dark:border-sky-500/25 bg-[#fbfaf7] dark:bg-[#111827] p-5 sm:p-6 shadow-sm">
           <div className="flex items-center justify-between gap-2 mb-2">
             <div className="flex items-center gap-2">
               <Sparkles className="w-4 h-4 text-sky-500 dark:text-sky-400" />

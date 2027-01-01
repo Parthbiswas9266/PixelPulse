@@ -46,7 +46,7 @@ export function Header({
     : 'bg-slate-400 dark:bg-slate-500';
 
   return (
-    <header className="sticky top-0 z-30 border-b border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-[#0b1120]/90 backdrop-blur-md">
+    <header className="sticky top-0 z-30 border-b border-slate-200 dark:border-slate-800 bg-[#f4f3ee]/90 dark:bg-[#0b1120]/90 backdrop-blur-md">
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 py-3">
         {/* Desktop & Mobile Row 1 */}
         <div className="flex items-center justify-between gap-3">

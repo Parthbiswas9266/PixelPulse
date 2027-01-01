@@ -11,7 +11,7 @@ export function FactoryResetModal({ isOpen, onClose, onConfirm }) {
       aria-modal="true"
       aria-labelledby="reset-modal-title"
     >
-      <div className="w-full max-w-md rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] shadow-2xl overflow-hidden">
+      <div className="w-full max-w-md rounded-2xl border border-slate-200 dark:border-slate-800 bg-[#fbfaf7] dark:bg-[#111827] shadow-2xl overflow-hidden">
         <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-slate-800">
           <div className="flex items-center gap-2.5">
             <div className="w-9 h-9 rounded-xl bg-rose-100 dark:bg-rose-500/15 text-[#e11d48] dark:text-[#f43f5e] flex items-center justify-center">

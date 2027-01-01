@@ -54,7 +54,7 @@ export function PairingModal({ isOpen, onClose, onCreateCode, isSandbox, showToa
       aria-modal="true"
       aria-labelledby="pairing-modal-title"
     >
-      <div className="w-full max-w-md rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] shadow-2xl overflow-hidden">
+      <div className="w-full max-w-md rounded-2xl border border-slate-200 dark:border-slate-800 bg-[#fbfaf7] dark:bg-[#111827] shadow-2xl overflow-hidden">
         <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-slate-800">
           <div className="flex items-center gap-2.5">
             <div className="w-9 h-9 rounded-xl bg-sky-100 dark:bg-sky-500/15 text-[#0284c7] dark:text-sky-400 flex items-center justify-center">

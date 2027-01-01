@@ -85,19 +85,19 @@ export function AuthScreen({ isDark, onToggleTheme, onEnterSandbox, showToast })
   };
 
   return (
-    <div className="min-h-screen bg-[#f8fafc] dark:bg-[#0b1120] text-slate-900 dark:text-white flex flex-col justify-center items-center px-4 py-10 relative">
+    <div className="min-h-screen bg-[#f4f3ee] dark:bg-[#0b1120] text-slate-900 dark:text-white flex flex-col justify-center items-center px-4 py-10 relative">
       {/* Top-right theme toggle */}
       <button
         type="button"
         onClick={onToggleTheme}
         aria-label={isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
-        className="fixed top-4 right-4 flex items-center gap-1.5 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer"
+        className="fixed top-4 right-4 flex items-center gap-1.5 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-[#fbfaf7] dark:bg-[#111827] text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer"
       >
         {isDark ? <Sun className="w-4 h-4 text-amber-300" /> : <Moon className="w-4 h-4 text-slate-600" />}
         <span className="hidden sm:inline">{isDark ? 'Light' : 'Dark'}</span>
       </button>
 
-      <div className="w-full max-w-md rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-7 sm:p-8 shadow-xl shadow-slate-200/50 dark:shadow-black/40">
+      <div className="w-full max-w-md rounded-2xl border border-slate-200 dark:border-slate-800 bg-[#fbfaf7] dark:bg-[#111827] p-7 sm:p-8 shadow-xl shadow-slate-200/50 dark:shadow-black/40">
         {/* Brand */}
         <div className="flex flex-col items-center text-center mb-7">
           <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-sky-400 via-sky-500 to-blue-600 flex items-center justify-center shadow-lg shadow-sky-500/30 mb-4">

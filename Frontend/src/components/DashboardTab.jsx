@@ -134,7 +134,7 @@ export function DashboardTab({
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
       {/* Left Card — Live Enclosure Preview (NO telemetry strip on Dashboard!) */}
-      <section className="lg:col-span-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-5 sm:p-6 shadow-sm">
+      <section className="lg:col-span-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-[#fbfaf7] dark:bg-[#111827] p-5 sm:p-6 shadow-sm">
         <div className="flex items-start justify-between gap-3 mb-5">
           <div>
             <h2 className="text-base sm:text-lg font-semibold text-slate-900 dark:text-white leading-tight">
@@ -253,7 +253,7 @@ export function DashboardTab({
       </section>
 
       {/* Right Card — Active Mode Switcher */}
-      <section className="lg:col-span-7 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] p-5 sm:p-6 shadow-sm">
+      <section className="lg:col-span-7 rounded-2xl border border-slate-200 dark:border-slate-800 bg-[#fbfaf7] dark:bg-[#111827] p-5 sm:p-6 shadow-sm">
         <div>
           <h2 className="text-base sm:text-lg font-semibold text-slate-900 dark:text-white leading-tight">
             Active Mode Switcher
@@ -361,7 +361,7 @@ export function DashboardTab({
                     setPomoRunning(false);
                     setPomoRemaining(POMODORO_DEFAULT_SECONDS);
                   }}
-                  className="flex items-center gap-1.5 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#111827] text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer transition-colors"
+                  className="flex items-center gap-1.5 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-[#fbfaf7] dark:bg-[#111827] text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer transition-colors"
                 >
                   <RotateCcw className="w-3.5 h-3.5" />
                   Reset
