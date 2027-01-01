@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="pp-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#pp-grad)" />
+  <!-- 3x3 PixelPulse LED grid -->
+  <rect x="15" y="15" width="9" height="9" rx="2.2" fill="#ffffff" />
+  <rect x="27.5" y="15" width="9" height="9" rx="2.2" fill="#e0f2fe" fill-opacity="0.85" />
+  <rect x="40" y="15" width="9" height="9" rx="2.2" fill="#ffffff" />
+
+  <rect x="15" y="27.5" width="9" height="9" rx="2.2" fill="#e0f2fe" fill-opacity="0.85" />
+  <rect x="27.5" y="27.5" width="9" height="9" rx="2.2" fill="#ffffff" />
+  <rect x="40" y="27.5" width="9" height="9" rx="2.2" fill="#e0f2fe" fill-opacity="0.85" />
+
+  <rect x="15" y="40" width="9" height="9" rx="2.2" fill="#ffffff" />
+  <rect x="27.5" y="40" width="9" height="9" rx="2.2" fill="#e0f2fe" fill-opacity="0.85" />
+  <rect x="40" y="40" width="9" height="9" rx="2.2" fill="#ffffff" />
+</svg>
