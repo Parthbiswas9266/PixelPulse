@@ -77,7 +77,7 @@ export function DevicesOtaTab({
   ];
 
   const isDeploying = otaProgress !== null;
-  const upToDate = device.fwVersion === device.latestVersion;
+  const upToDate = device.fwVersion !== '—' && device.fwVersion === device.latestVersion;
 
   return (
     <div className="space-y-6">

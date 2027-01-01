@@ -12,9 +12,14 @@ export function PairingModal({ isOpen, onClose, onCreateCode, isSandbox, showToa
     setLoading(true);
     setCopied(false);
     const result = await onCreateCode();
+    setCode(result?.code || '');
     if (result?.code) {
-      setCode(result.code);
-      setSecondsLeft(600);
+      const left = result.expiresAt
+        ? Math.floor((new Date(result.expiresAt).getTime() - Date.now()) / 1000)
+        : 600;
+      setSecondsLeft(Math.min(600, Math.max(0, left)));
+    } else {
+      setSecondsLeft(0);
     }
     setLoading(false);
   };
